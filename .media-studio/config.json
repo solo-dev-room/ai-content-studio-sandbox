@@ -41,7 +41,8 @@
       "label": "台本生成",
       "iconName": "FileText",
       "targetStatus": "generating",
-      "description": "LLM エージェント（ジェミー）が企画とセリフタイムラインを自動生成します"
+      "description": "LLM エージェント（ジェミー）が企画とセリフタイムラインを自動生成します",
+      "skill": ".media-studio/skills/script-production/SKILL.md"
     },
     {
       "id": "action-voice",
