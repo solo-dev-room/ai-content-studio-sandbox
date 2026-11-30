@@ -1,0 +1,98 @@
+{
+  "projectId": "solo-dev-room-shorts",
+  "projectName": "一人開発室（サンドボックス検証）",
+  "repository": "solo-dev-room/ai-content-studio-sandbox",
+  "description": "検証用サンドボックス: YouTube Shorts 9:16 自動生成スタジオ",
+  "previewMode": "video-9-16",
+  "defaultRunner": "gemini-cli",
+  "agents": [
+    {
+      "id": "user-toshiaki",
+      "name": "Toshiaki",
+      "role": "プロデューサー / ディレクター",
+      "avatar": "👨‍💻",
+      "type": "human",
+      "color": "#3b82f6",
+      "badge": "Owner",
+      "githubUsername": "tasazuma"
+    },
+    {
+      "id": "agent-gemmy",
+      "name": "ジェミー",
+      "role": "台本・企画エージェント",
+      "avatar": "✨",
+      "type": "ai",
+      "color": "#a855f7",
+      "badge": "AI Script"
+    },
+    {
+      "id": "agent-corde",
+      "name": "コーデ",
+      "role": "動画レンダリングエージェント",
+      "avatar": "⚡",
+      "type": "ai",
+      "color": "#06b6d4",
+      "badge": "AI Render"
+    }
+  ],
+  "pipelineActions": [
+    {
+      "id": "action-script",
+      "label": "台本生成",
+      "iconName": "FileText",
+      "targetStatus": "generating",
+      "description": "LLM エージェント（ジェミー）が企画とセリフタイムラインを自動生成します"
+    },
+    {
+      "id": "action-voice",
+      "label": "音声合成",
+      "iconName": "Mic",
+      "targetStatus": "generating",
+      "description": "VOICEPEAK / Style-Bert-VITS2 で各セリフの音声を生成します"
+    },
+    {
+      "id": "action-render",
+      "label": "動画レンダリング",
+      "iconName": "Video",
+      "targetStatus": "generating",
+      "description": "Remotion / Blender CLI で 9:16 縦長動画をレンダリングします"
+    },
+    {
+      "id": "action-publish",
+      "label": "YouTube予約＋X告知セット",
+      "iconName": "Calendar",
+      "targetStatus": "published",
+      "description": "YouTube Shorts 予約投稿と X (Twitter) 告知ポストをスケジュールします"
+    }
+  ],
+  "assetCategories": [
+    {
+      "id": "characters",
+      "name": "キャラクター立ち絵",
+      "iconName": "User",
+      "acceptTypes": [
+        "png",
+        "webp"
+      ]
+    },
+    {
+      "id": "backgrounds",
+      "name": "Blender背景",
+      "iconName": "Image",
+      "acceptTypes": [
+        "png",
+        "jpg",
+        "blend"
+      ]
+    },
+    {
+      "id": "bgm",
+      "name": "BGM・効果音",
+      "iconName": "Music",
+      "acceptTypes": [
+        "mp3",
+        "wav"
+      ]
+    }
+  ]
+}
