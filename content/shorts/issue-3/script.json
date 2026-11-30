@@ -1,0 +1,119 @@
+{
+  "issueNumber": 3,
+  "title": "【テストissue】テスト動画作成#1",
+  "targetDurationSeconds": 60,
+  "dialogueLines": [
+    {
+      "id": "line-1",
+      "speaker": "ジェミー",
+      "text": "この台本、実はAIが書いてます！",
+      "duration": 3,
+      "characterAction": "smile",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-2",
+      "speaker": "コデ",
+      "text": "えっ、このツッコミも？",
+      "duration": 2.5,
+      "characterAction": "nod",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-3",
+      "speaker": "ジェミー",
+      "text": "もちろん！今日はそのテスト動画、第1回です！",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-4",
+      "speaker": "コデ",
+      "text": "動画づくりって、撮る前の台本で止まりがちなんだよね。",
+      "duration": 5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-5",
+      "speaker": "ジェミー",
+      "text": "しかもメモも修正履歴も、気づけばバラバラ…。",
+      "duration": 4.5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-6",
+      "speaker": "コデ",
+      "text": "あるある。最新版がどれか、もう分からない。",
+      "duration": 4.5,
+      "characterAction": "nod",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-7",
+      "speaker": "ジェミー",
+      "text": "そこでmedia-studio！まずGitHubのIssueを用意します。",
+      "duration": 5.5,
+      "characterAction": "smile",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-8",
+      "speaker": "コデ",
+      "text": "そこからAIに、台本づくりを任せるわけだ。",
+      "duration": 4.5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-9",
+      "speaker": "ジェミー",
+      "text": "そう！できた台本は、Draft PRとして届きます。",
+      "duration": 5,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-10",
+      "speaker": "コデ",
+      "text": "差分で見られるから、どこを直したかも一目で分かるね。",
+      "duration": 5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-11",
+      "speaker": "ジェミー",
+      "text": "AIが下書き、最後に決めるのは人間。ここが大事！",
+      "duration": 5,
+      "characterAction": "smile",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-12",
+      "speaker": "コデ",
+      "text": "ちなみに今回のIssue、本文に何て書いてあったの？",
+      "duration": 4.5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-13",
+      "speaker": "ジェミー",
+      "text": "テーマの指定、ゼロでした！",
+      "duration": 2.5,
+      "characterAction": "smile",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-14",
+      "speaker": "コデ",
+      "text": "まずそこを書いて！",
+      "duration": 2,
+      "characterAction": "nod",
+      "cameraWork": "close-up"
+    }
+  ]
+}
