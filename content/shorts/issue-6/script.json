@@ -1,0 +1,127 @@
+{
+  "issueNumber": 6,
+  "title": "【テスト】テスト動画#4",
+  "targetDurationSeconds": 54,
+  "dialogueLines": [
+    {
+      "id": "line-1",
+      "speaker": "ジェミー",
+      "text": "テスト動画4本目、本文が空なんだけど！？",
+      "duration": 2,
+      "characterAction": "shock",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-2",
+      "speaker": "コデくん",
+      "text": "Issue 6番ね。動作確認テストだから中身は空っぽなんだよ。",
+      "duration": 3.5,
+      "characterAction": "sigh",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-3",
+      "speaker": "ジェミー",
+      "text": "自由に盛っていいってこと！？よし、今すぐトレンド検索してくる！",
+      "duration": 3.5,
+      "characterAction": "excited",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-4",
+      "speaker": "コデくん",
+      "text": "待って待って。テスト動画で3時間リサーチ始めないで。1分以内だよ。",
+      "duration": 3.5,
+      "characterAction": "panic",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-5",
+      "speaker": "ジェミー",
+      "text": "でも『テストです』だけじゃ寂しいじゃん！自動台本の実力、見せつけようよ！",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-6",
+      "speaker": "コデくん",
+      "text": "たしかに。Issueから台本JSONとPRまで自動生成できるのは強いよね。",
+      "duration": 4,
+      "characterAction": "nod",
+      "cameraWork": "medium"
+    },
+    {
+      "id": "line-7",
+      "speaker": "ジェミー",
+      "text": "でしょ！？冒頭2秒で掴んで、テンポよく掛け合って、50秒台に収めるプロ仕様！",
+      "duration": 4,
+      "characterAction": "proud",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-8",
+      "speaker": "コデくん",
+      "text": "世界観もズレないし、レビューも楽。検証としてはかなり優秀かも。",
+      "duration": 3.5,
+      "characterAction": "thinking",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-9",
+      "speaker": "ジェミー",
+      "text": "よし！この勢いで爆破演出と3D字幕を入れる方法も検索して…",
+      "duration": 4,
+      "characterAction": "excited",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-10",
+      "speaker": "コデくん",
+      "text": "やめとけ。また仕様を勝手に盛ると、アンちゃんが静かにメガネ光らせるよ。",
+      "duration": 4,
+      "characterAction": "sweat",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-11",
+      "speaker": "ジェミー",
+      "text": "うっ…それは絶対にマズい！今日はMVPでシンプルにまとめます！",
+      "duration": 3.5,
+      "characterAction": "flustered",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-12",
+      "speaker": "コデくん",
+      "text": "それでいいんだよ。テスト動画#4の台本、確認が通ったら次工程へ回そう。",
+      "duration": 4,
+      "characterAction": "nod",
+      "cameraWork": "medium"
+    },
+    {
+      "id": "line-13",
+      "speaker": "ジェミー",
+      "text": "了解！Draft PRを起票して、さっそくレビューお願いするね！",
+      "duration": 3.5,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-14",
+      "speaker": "コデくん",
+      "text": "おつかれさま。…ちなみにテスト動画#5もすぐ来そうだけど。",
+      "duration": 3.5,
+      "characterAction": "wry-smile",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-15",
+      "speaker": "ジェミー",
+      "text": "えっ本当！？じゃあ今のうちにネタ検索しとくねーー！！",
+      "duration": 3.5,
+      "characterAction": "run",
+      "cameraWork": "wide"
+    }
+  ]
+}
