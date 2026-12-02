@@ -1,0 +1,119 @@
+{
+  "issueNumber": 5,
+  "title": "【テスト】テスト動画作成#3",
+  "targetDurationSeconds": 60,
+  "dialogueLines": [
+    {
+      "id": "line-1",
+      "speaker": "ジェミー",
+      "text": "えっ、Issueを書くだけで動画が作れるの！？",
+      "duration": 2,
+      "characterAction": "surprise",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-2",
+      "speaker": "コデ",
+      "text": "そう！テスト動画作成も第3弾、開発と動画制作がついに合体したんだ。",
+      "duration": 3.5,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-3",
+      "speaker": "ジェミー",
+      "text": "でもショート動画って、企画から台本、編集までめちゃ大変じゃない？",
+      "duration": 3.5,
+      "characterAction": "think",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-4",
+      "speaker": "コデ",
+      "text": "そこが課題だったんだ。アイデアがあっても、作業が重くて続かないよね。",
+      "duration": 4,
+      "characterAction": "nod",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-5",
+      "speaker": "ジェミー",
+      "text": "わかるー！構成を考えてるだけで1日が終わっちゃうこともあるもん。",
+      "duration": 3.5,
+      "characterAction": "sigh",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-6",
+      "speaker": "コデ",
+      "text": "だからGitHub Issueを企画ブリーフにして、AIに委任する仕組みにしたんだ！",
+      "duration": 4.5,
+      "characterAction": "point",
+      "cameraWork": "zoom-in"
+    },
+    {
+      "id": "line-7",
+      "speaker": "ジェミー",
+      "text": "今回のIssue5番みたいに、タイトルと概要を同期するだけで動き出すんだね！",
+      "duration": 4,
+      "characterAction": "excited",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-8",
+      "speaker": "コデ",
+      "text": "そう！僕が開発フローを支えて、ジェミーがテンポいい台本を自動で組むんだよ。",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-9",
+      "speaker": "ジェミー",
+      "text": "しかも成果物はブランチに保存されて、Draft PRでレビューまで自動化！",
+      "duration": 4,
+      "characterAction": "excited",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-10",
+      "speaker": "コデ",
+      "text": "普段の開発ワークフローそのままに、動画制作を回せるのが本当に熱いよね。",
+      "duration": 4,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-11",
+      "speaker": "ジェミー",
+      "text": "テスト動画第3弾の今回も、Issueと連動してバッチリ台本が仕上がったよ！",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "pan-in"
+    },
+    {
+      "id": "line-12",
+      "speaker": "コデ",
+      "text": "よし、あとはPRを確認してマージすれば、次の制作工程へ進めるね。",
+      "duration": 3.5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-13",
+      "speaker": "ジェミー",
+      "text": "AIとの動画づくり、どこまで自動化できるかぜひ見届けてね！",
+      "duration": 3.5,
+      "characterAction": "wave",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-14",
+      "speaker": "コデ",
+      "text": "テスト動画#3の感想や試してほしい企画は、ぜひコメント欄で教えてね！",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "two-shot"
+    }
+  ]
+}
