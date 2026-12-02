@@ -1,0 +1,127 @@
+{
+  "issueNumber": 4,
+  "title": "【テスト】テスト動画作成#2",
+  "targetDurationSeconds": 60,
+  "dialogueLines": [
+    {
+      "id": "line-1",
+      "speaker": "ジェミー",
+      "text": "Issue だけでショート動画が作れるってマジ！？",
+      "duration": 2.5,
+      "characterAction": "excited",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-2",
+      "speaker": "コデ",
+      "text": "マジだよ！今日はテスト動画作成、第2弾の検証回だね。",
+      "duration": 3.5,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-3",
+      "speaker": "ジェミー",
+      "text": "でもショート動画って、台本作りもテンポ調整も毎回大変じゃない？",
+      "duration": 4,
+      "characterAction": "think",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-4",
+      "speaker": "コデ",
+      "text": "冒頭2秒で掴んで60秒に収めるの、手作業だと結構沼るんだよね。",
+      "duration": 4,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-5",
+      "speaker": "ジェミー",
+      "text": "わかる！気づいたら編集だけで夜中になってるやつ！",
+      "duration": 3.5,
+      "characterAction": "surprise",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-6",
+      "speaker": "コデ",
+      "text": "Issue を立てるだけで、AIが掛け合い台本を自動生成してくれるんだ。",
+      "duration": 4,
+      "characterAction": "point",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-7",
+      "speaker": "ジェミー",
+      "text": "えっ！秒数やカメラワーク、表情まで全部自動で組んでくれるの？",
+      "duration": 4,
+      "characterAction": "excited",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-8",
+      "speaker": "コデ",
+      "text": "そのまま自動でブランチを切って、Draft PR まで作ってくれるよ。",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-9",
+      "speaker": "ジェミー",
+      "text": "ちなみにテスト第1弾と比べて、今回はどこが進化したの？",
+      "duration": 3.5,
+      "characterAction": "think",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-10",
+      "speaker": "コデ",
+      "text": "冒頭の掴みとテンポ配分を最適化して、最後まで見たくなる構成にしたよ！",
+      "duration": 4.5,
+      "characterAction": "point",
+      "cameraWork": "zoom-in"
+    },
+    {
+      "id": "line-11",
+      "speaker": "ジェミー",
+      "text": "確かに今の掛け合いもサクサクで気持ちいい！毎日投稿も夢じゃないね！",
+      "duration": 4,
+      "characterAction": "smile",
+      "cameraWork": "two-shot"
+    },
+    {
+      "id": "line-12",
+      "speaker": "コデ",
+      "text": "人は企画とレビューに集中して、下準備は全部エージェントに任せられるんだ。",
+      "duration": 4.5,
+      "characterAction": "nod",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-13",
+      "speaker": "ジェミー",
+      "text": "じゃあバズる企画の Issue を100個立てておこうかな！",
+      "duration": 3.5,
+      "characterAction": "laugh",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-14",
+      "speaker": "コデ",
+      "text": "待って待って、レビューする人間の体力が持たないから！",
+      "duration": 3,
+      "characterAction": "surprise",
+      "cameraWork": "bust"
+    },
+    {
+      "id": "line-15",
+      "speaker": "ジェミー",
+      "text": "テスト第2弾はここまで！次の動画もお楽しみに！",
+      "duration": 3,
+      "characterAction": "wave",
+      "cameraWork": "two-shot"
+    }
+  ]
+}
