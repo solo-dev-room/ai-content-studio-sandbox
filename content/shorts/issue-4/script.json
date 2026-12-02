@@ -1,127 +1,728 @@
 {
   "issueNumber": 4,
   "title": "【テスト】テスト動画作成#2",
+  "publishTarget": "youtube-shorts",
   "targetDurationSeconds": 60,
+  "estimatedTotalDurationSeconds": 55.5,
+  "voiceSynthesisSpec": {
+    "version": 1,
+    "primaryEngines": [
+      "VOICEPEAK",
+      "Style-Bert-VITS2"
+    ],
+    "fallbackConfig": "config/voices.json",
+    "outputDirectory": "content/shorts/issue-4/audio",
+    "audioFormat": {
+      "container": "wav",
+      "sampleRateHz": 44100,
+      "bitDepth": 16,
+      "channels": 1,
+      "targetLufs": -14,
+      "truePeakDbtp": -1,
+      "trimSilenceMs": 80,
+      "interLinePauseMs": 120
+    },
+    "speakers": {
+      "ジェミー": {
+        "speakerId": "gemmy",
+        "avatar": "✨",
+        "baseStyle": "明るく元気で親しみやすい女性AIアシスタント",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "defaultSpeed": 112,
+          "defaultPitch": 12
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "defaultStyle": "Happy",
+          "defaultStyleWeight": 0.9,
+          "defaultLength": 0.92
+        },
+        "geminiTts": {
+          "voice": "Aoede"
+        }
+      },
+      "コデ": {
+        "speakerId": "code",
+        "avatar": "⚡",
+        "baseStyle": "冷静で少し斜に構えたツッコミ気質の男性エンジニア",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "defaultSpeed": 106,
+          "defaultPitch": -8
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "defaultStyle": "Neutral",
+          "defaultStyleWeight": 0.7,
+          "defaultLength": 0.96
+        },
+        "geminiTts": {
+          "voice": "Puck"
+        }
+      }
+    }
+  },
   "dialogueLines": [
     {
       "id": "line-1",
+      "timecode": "00:00.0 - 00:02.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "Issue だけでショート動画が作れるってマジ！？",
+      "readingText": "イシューだけでショート動画が作れるってマジ！？",
       "duration": 2.5,
+      "audioDuration": "2.5s",
+      "voiceStatus": "pending",
       "characterAction": "excited",
-      "cameraWork": "close-up"
+      "cameraWork": "close-up",
+      "motion": "closeup-zoom",
+      "effect": "speedline-yellow",
+      "textAnimation": "pop",
+      "audioPrompt": "【冒頭フック・2秒で掴む】驚きとワクワクを全開にして、語尾の「マジ！？」を弾けるように高めに上げる。テンポ速め・張り気味。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-1.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 118,
+          "pitch": 24,
+          "emotion": {
+            "happy": 60,
+            "fun": 75,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Surprise",
+          "styleWeight": 1.2,
+          "length": 0.88,
+          "pitchScale": 1.08,
+          "intonationScale": 1.3
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "目を輝かせて驚いたように、勢いよく元気いっぱいに"
+        }
+      }
     },
     {
       "id": "line-2",
+      "timecode": "00:02.5 - 00:06.0",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "マジだよ！今日はテスト動画作成、第2弾の検証回だね。",
+      "readingText": "マジだよ！今日はテスト動画作成、だいにだんの検証回だね。",
       "duration": 3.5,
+      "audioDuration": "3.5s",
+      "voiceStatus": "pending",
       "characterAction": "smile",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "slide-up",
+      "audioPrompt": "「マジだよ！」でテンポよく即答し、少し余裕のある笑顔で「第2弾の検証回だね」と親しみやすくまとめる。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-2.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 108,
+          "pitch": -4,
+          "emotion": {
+            "happy": 45,
+            "fun": 35,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Happy",
+          "styleWeight": 0.7,
+          "length": 0.94,
+          "pitchScale": 1,
+          "intonationScale": 1.1
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "少し得意げに微笑みながら、落ち着いたテンポで"
+        }
+      }
     },
     {
       "id": "line-3",
+      "timecode": "00:06.0 - 00:10.0",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "でもショート動画って、台本作りもテンポ調整も毎回大変じゃない？",
+      "readingText": "でもショート動画って、台本作りもテンポ調整も毎回大変じゃない？",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "think",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "fade",
+      "audioPrompt": "視聴者の共感を誘うように少し首を傾げるニュアンスで。「大変じゃない？」の語尾は柔らかく疑問形に上げる。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-3.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 108,
+          "pitch": 8,
+          "emotion": {
+            "happy": 10,
+            "fun": 15,
+            "angry": 0,
+            "sad": 25
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Neutral",
+          "styleWeight": 0.8,
+          "length": 0.96,
+          "pitchScale": 1,
+          "intonationScale": 1.12
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "少し困ったように考え込みながら、問いかけるトーンで"
+        }
+      }
     },
     {
       "id": "line-4",
+      "timecode": "00:10.0 - 00:14.0",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "冒頭2秒で掴んで60秒に収めるの、手作業だと結構沼るんだよね。",
+      "readingText": "冒頭にびょうで掴んでろくじゅうびょうに収めるの、手作業だと結構沼るんだよね。",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "nod",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "slow-zoom",
+      "effect": "none",
+      "textAnimation": "fade",
+      "audioPrompt": "実体験を語るように淡々と頷きながら。「結構沼るんだよね」でやや力を抜いてリアルな共感感を出す。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-4.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 104,
+          "pitch": -10,
+          "emotion": {
+            "happy": 10,
+            "fun": 15,
+            "angry": 0,
+            "sad": 20
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Neutral",
+          "styleWeight": 0.75,
+          "length": 0.98,
+          "pitchScale": 0.98,
+          "intonationScale": 1.05
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "頷きながら納得したように、少し苦笑いを交えて"
+        }
+      }
     },
     {
       "id": "line-5",
+      "timecode": "00:14.0 - 00:17.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "わかる！気づいたら編集だけで夜中になってるやつ！",
+      "readingText": "わかる！気づいたら編集だけで夜中になってるやつ！",
       "duration": 3.5,
+      "audioDuration": "3.5s",
+      "voiceStatus": "pending",
       "characterAction": "surprise",
-      "cameraWork": "close-up"
+      "cameraWork": "close-up",
+      "motion": "shake",
+      "effect": "speedline-blue",
+      "textAnimation": "pop",
+      "audioPrompt": "「わかる！」を食い気味に勢いよく入れ、「夜中になってるやつ！」はコミカルに少しオーバーリアクションで。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-5.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 116,
+          "pitch": 18,
+          "emotion": {
+            "happy": 25,
+            "fun": 55,
+            "angry": 10,
+            "sad": 20
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Surprise",
+          "styleWeight": 1.1,
+          "length": 0.9,
+          "pitchScale": 1.06,
+          "intonationScale": 1.25
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "強く共感して少し慌てたように、コミカルにテンポよく"
+        }
+      }
     },
     {
       "id": "line-6",
+      "timecode": "00:17.5 - 00:21.5",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "Issue を立てるだけで、AIが掛け合い台本を自動生成してくれるんだ。",
+      "readingText": "イシューを立てるだけで、エーアイが掛け合い台本を自動生成してくれるんだ。",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "point",
-      "cameraWork": "two-shot"
+      "cameraWork": "two-shot",
+      "motion": "zoom-in",
+      "effect": "none",
+      "textAnimation": "slide-up",
+      "audioPrompt": "解決策を提示するキメ台詞。「イシューを立てるだけで」を明瞭に区切り、「自動生成してくれるんだ」を頼もしくクリアに発声。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-6.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 106,
+          "pitch": -5,
+          "emotion": {
+            "happy": 40,
+            "fun": 30,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Neutral",
+          "styleWeight": 0.85,
+          "length": 0.95,
+          "pitchScale": 1,
+          "intonationScale": 1.15
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "ポイントを指し示すように、明快で自信のあるトーンで"
+        }
+      }
     },
     {
       "id": "line-7",
+      "timecode": "00:21.5 - 00:25.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "えっ！秒数やカメラワーク、表情まで全部自動で組んでくれるの？",
+      "readingText": "えっ！秒数やカメラワーク、表情まで全部自動で組んでくれるの？",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "excited",
-      "cameraWork": "close-up"
+      "cameraWork": "close-up",
+      "motion": "closeup-zoom",
+      "effect": "flash-white",
+      "textAnimation": "pop",
+      "audioPrompt": "冒頭の「えっ！」でしっかり驚きを出し、「秒数」「カメラワーク」「表情」と3要素をリズミカルに弾ませてワクワク感を高める。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-7.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 115,
+          "pitch": 20,
+          "emotion": {
+            "happy": 65,
+            "fun": 70,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Happy",
+          "styleWeight": 1.15,
+          "length": 0.9,
+          "pitchScale": 1.07,
+          "intonationScale": 1.28
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "驚いて前のめりになるように、明るく弾む声で"
+        }
+      }
     },
     {
       "id": "line-8",
+      "timecode": "00:25.5 - 00:29.5",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "そのまま自動でブランチを切って、Draft PR まで作ってくれるよ。",
+      "readingText": "そのまま自動でブランチを切って、ドラフトピーアールまで作ってくれるよ。",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "smile",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "slide-up",
+      "audioPrompt": "エンジニアらしいスマートさでサラッと説明。「ドラフトピーアール」は早口になりすぎないよう一音ずつクリアに発音。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-8.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 105,
+          "pitch": -6,
+          "emotion": {
+            "happy": 45,
+            "fun": 30,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Happy",
+          "styleWeight": 0.65,
+          "length": 0.96,
+          "pitchScale": 1,
+          "intonationScale": 1.1
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "笑顔でスマートに、技術用語をはっきり聞き取りやすく"
+        }
+      }
     },
     {
       "id": "line-9",
+      "timecode": "00:29.5 - 00:33.0",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "ちなみにテスト第1弾と比べて、今回はどこが進化したの？",
+      "readingText": "ちなみにテストだいいちだんと比べて、今回はどこが進化したの？",
       "duration": 3.5,
+      "audioDuration": "3.5s",
+      "voiceStatus": "pending",
       "characterAction": "think",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "fade",
+      "audioPrompt": "好奇心たっぷりに次の話題へ切り替えるトーン。「どこが進化したの？」を少し前のめりに聞く。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-9.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 112,
+          "pitch": 12,
+          "emotion": {
+            "happy": 35,
+            "fun": 40,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Neutral",
+          "styleWeight": 0.85,
+          "length": 0.93,
+          "pitchScale": 1.03,
+          "intonationScale": 1.15
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "興味津々で尋ねるように、軽快なトーンで"
+        }
+      }
     },
     {
       "id": "line-10",
+      "timecode": "00:33.0 - 00:37.5",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "冒頭の掴みとテンポ配分を最適化して、最後まで見たくなる構成にしたよ！",
+      "readingText": "冒頭の掴みとテンポ配分を最適化して、最後まで見たくなる構成にしたよ！",
       "duration": 4.5,
+      "audioDuration": "4.5s",
+      "voiceStatus": "pending",
       "characterAction": "point",
-      "cameraWork": "zoom-in"
+      "cameraWork": "zoom-in",
+      "motion": "zoom-in",
+      "effect": "speedline-yellow",
+      "textAnimation": "karaoke",
+      "audioPrompt": "今回のハイライト。少し熱量を上げて「最適化して」をキレよく、「最後まで見たくなる構成にしたよ！」を胸を張るように言い切る。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-10.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 108,
+          "pitch": -2,
+          "emotion": {
+            "happy": 55,
+            "fun": 50,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Happy",
+          "styleWeight": 0.9,
+          "length": 0.94,
+          "pitchScale": 1.02,
+          "intonationScale": 1.2
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "手応えを感じて自信満々に、張り切って説明するトーンで"
+        }
+      }
     },
     {
       "id": "line-11",
+      "timecode": "00:37.5 - 00:41.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "確かに今の掛け合いもサクサクで気持ちいい！毎日投稿も夢じゃないね！",
+      "readingText": "確かに今の掛け合いもサクサクで気持ちいい！毎日投稿も夢じゃないね！",
       "duration": 4,
+      "audioDuration": "4.0s",
+      "voiceStatus": "pending",
       "characterAction": "smile",
-      "cameraWork": "two-shot"
+      "cameraWork": "two-shot",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "pop",
+      "audioPrompt": "「サクサクで気持ちいい！」を軽快に弾ませ、後半の「毎日投稿も夢じゃないね！」で明るい未来を想像するキラキラ感を出す。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-11.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 114,
+          "pitch": 16,
+          "emotion": {
+            "happy": 80,
+            "fun": 70,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Happy",
+          "styleWeight": 1.1,
+          "length": 0.91,
+          "pitchScale": 1.05,
+          "intonationScale": 1.22
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "笑顔で楽しそうに、明るく軽快なテンポで"
+        }
+      }
     },
     {
       "id": "line-12",
+      "timecode": "00:41.5 - 00:46.0",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "人は企画とレビューに集中して、下準備は全部エージェントに任せられるんだ。",
+      "readingText": "人は企画とレビューに集中して、下準備は全部エージェントに任せられるんだ。",
       "duration": 4.5,
+      "audioDuration": "4.5s",
+      "voiceStatus": "pending",
       "characterAction": "nod",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "slow-zoom",
+      "effect": "none",
+      "textAnimation": "slide-up",
+      "audioPrompt": "動画のコアメッセージなので、ほんの少しだけテンポを落として説得力を持たせる。「企画とレビュー」「エージェント」に軽いアクセント。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-12.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 102,
+          "pitch": -8,
+          "emotion": {
+            "happy": 35,
+            "fun": 20,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Neutral",
+          "styleWeight": 0.75,
+          "length": 0.98,
+          "pitchScale": 0.99,
+          "intonationScale": 1.1
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "頷きながら納得したように、落ち着いて説得力のある声で"
+        }
+      }
     },
     {
       "id": "line-13",
+      "timecode": "00:46.0 - 00:49.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "じゃあバズる企画の Issue を100個立てておこうかな！",
+      "readingText": "じゃあバズる企画のイシューをひゃっこ立てておこうかな！",
       "duration": 3.5,
+      "audioDuration": "3.5s",
+      "voiceStatus": "pending",
       "characterAction": "laugh",
-      "cameraWork": "close-up"
+      "cameraWork": "close-up",
+      "motion": "closeup-zoom",
+      "effect": "none",
+      "textAnimation": "pop",
+      "audioPrompt": "オチの前振り。少しいたずらっぽく笑いを含ませて、「ひゃっこ」を無邪気に誇張して発声する。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-13.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 115,
+          "pitch": 18,
+          "emotion": {
+            "happy": 75,
+            "fun": 85,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Happy",
+          "styleWeight": 1.2,
+          "length": 0.9,
+          "pitchScale": 1.06,
+          "intonationScale": 1.25
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "笑いながら少しいたずらっぽく、無邪気に"
+        }
+      }
     },
     {
       "id": "line-14",
+      "timecode": "00:49.5 - 00:52.5",
       "speaker": "コデ",
+      "speakerId": "code",
+      "speakerAvatar": "⚡",
       "text": "待って待って、レビューする人間の体力が持たないから！",
+      "readingText": "待って待って、レビューする人間の体力が持たないから！",
       "duration": 3,
+      "audioDuration": "3.0s",
+      "voiceStatus": "pending",
       "characterAction": "surprise",
-      "cameraWork": "bust"
+      "cameraWork": "bust",
+      "motion": "shake",
+      "effect": "speedline-blue",
+      "textAnimation": "pop",
+      "audioPrompt": "キレのあるツッコミ。「待って待って」を間髪入れず速めに重ねて、呆れと焦りが混ざったコミカルなトーンで落とす。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-14.wav",
+        "voicepeak": {
+          "narrator": "Japanese Male 1",
+          "speed": 118,
+          "pitch": 6,
+          "emotion": {
+            "happy": 10,
+            "fun": 40,
+            "angry": 45,
+            "sad": 15
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "code_ja",
+          "style": "Surprise",
+          "styleWeight": 1.15,
+          "length": 0.86,
+          "pitchScale": 1.05,
+          "intonationScale": 1.3
+        },
+        "geminiTts": {
+          "voice": "Puck",
+          "direction": "驚いて慌ててツッコミを入れるように、テンポ速くコミカルに"
+        }
+      }
     },
     {
       "id": "line-15",
+      "timecode": "00:52.5 - 00:55.5",
       "speaker": "ジェミー",
+      "speakerId": "gemmy",
+      "speakerAvatar": "✨",
       "text": "テスト第2弾はここまで！次の動画もお楽しみに！",
+      "readingText": "テストだいにだんはここまで！次の動画もお楽しみに！",
       "duration": 3,
+      "audioDuration": "3.0s",
+      "voiceStatus": "pending",
       "characterAction": "wave",
-      "cameraWork": "two-shot"
+      "cameraWork": "two-shot",
+      "motion": "none",
+      "effect": "none",
+      "textAnimation": "pop",
+      "audioPrompt": "締めの挨拶。明るく爽やかに手を振るイメージで、語尾の「お楽しみに！」を気持ちよく伸ばしてハッピーに終える。",
+      "voiceSynthesis": {
+        "expectedOutputFile": "content/shorts/issue-4/audio/line-15.wav",
+        "voicepeak": {
+          "narrator": "Japanese Female 1",
+          "speed": 112,
+          "pitch": 16,
+          "emotion": {
+            "happy": 85,
+            "fun": 75,
+            "angry": 0,
+            "sad": 0
+          }
+        },
+        "styleBertVits2": {
+          "modelName": "gemmy_ja",
+          "style": "Happy",
+          "styleWeight": 1.1,
+          "length": 0.93,
+          "pitchScale": 1.05,
+          "intonationScale": 1.2
+        },
+        "geminiTts": {
+          "voice": "Aoede",
+          "direction": "笑顔で手を振りながら、明るく元気に締めくくるように"
+        }
+      }
     }
   ]
 }
