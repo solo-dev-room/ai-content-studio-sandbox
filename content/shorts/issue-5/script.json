@@ -6,114 +6,122 @@
     {
       "id": "line-1",
       "speaker": "ジェミー",
-      "text": "えっ、Issueを書くだけで動画が作れるの！？",
+      "text": "えっ、テスト動画もう３本目！？本番はまだ！？",
       "duration": 2,
       "characterAction": "surprise",
       "cameraWork": "close-up"
     },
     {
       "id": "line-2",
-      "speaker": "コデ",
-      "text": "そう！テスト動画作成も第3弾、開発と動画制作がついに合体したんだ。",
+      "speaker": "コデくん",
+      "text": "落ち着いてジェミー。自動化の動作確認は本番より大事なんだよ。",
       "duration": 3.5,
-      "characterAction": "smile",
+      "characterAction": "calm",
       "cameraWork": "bust"
     },
     {
       "id": "line-3",
       "speaker": "ジェミー",
-      "text": "でもショート動画って、企画から台本、編集までめちゃ大変じゃない？",
-      "duration": 3.5,
-      "characterAction": "think",
-      "cameraWork": "bust"
+      "text": "わかりますけど！テスト１、２、３ってフォルダがテストだらけですよ！",
+      "duration": 4,
+      "characterAction": "panic",
+      "cameraWork": "medium"
     },
     {
       "id": "line-4",
-      "speaker": "コデ",
-      "text": "そこが課題だったんだ。アイデアがあっても、作業が重くて続かないよね。",
+      "speaker": "コデくん",
+      "text": "個人開発あるあるだね。『最終版_v3_本当』みたいなファイル増えがち。",
       "duration": 4,
       "characterAction": "nod",
-      "cameraWork": "close-up"
+      "cameraWork": "bust"
     },
     {
       "id": "line-5",
       "speaker": "ジェミー",
-      "text": "わかるー！構成を考えてるだけで1日が終わっちゃうこともあるもん。",
+      "text": "しかも毎回ちょっと直して最初から確認の繰り返しじゃないですか！",
       "duration": 3.5,
       "characterAction": "sigh",
-      "cameraWork": "two-shot"
+      "cameraWork": "close-up"
     },
     {
       "id": "line-6",
-      "speaker": "コデ",
-      "text": "だからGitHub Issueを企画ブリーフにして、AIに委任する仕組みにしたんだ！",
-      "duration": 4.5,
-      "characterAction": "point",
-      "cameraWork": "zoom-in"
+      "speaker": "コデくん",
+      "text": "手作業は大変だから、Issue から自動で台本を作る仕組みを試してるんだ。",
+      "duration": 4,
+      "characterAction": "explain",
+      "cameraWork": "medium"
     },
     {
       "id": "line-7",
       "speaker": "ジェミー",
-      "text": "今回のIssue5番みたいに、タイトルと概要を同期するだけで動き出すんだね！",
+      "text": "おおっ！企画を書くだけで、僕が爆速で台本ドラフトまで出せるんですね！",
       "duration": 4,
-      "characterAction": "excited",
-      "cameraWork": "bust"
+      "characterAction": "sparkle",
+      "cameraWork": "close-up"
     },
     {
       "id": "line-8",
-      "speaker": "コデ",
-      "text": "そう！僕が開発フローを支えて、ジェミーがテンポいい台本を自動で組むんだよ。",
+      "speaker": "コデくん",
+      "text": "そう。あとは Draft PR を確認するだけ。これでテストの手間が一気に減るよ。",
       "duration": 4,
-      "characterAction": "smile",
-      "cameraWork": "two-shot"
+      "characterAction": "explain",
+      "cameraWork": "bust"
     },
     {
       "id": "line-9",
       "speaker": "ジェミー",
-      "text": "しかも成果物はブランチに保存されて、Draft PRでレビューまで自動化！",
-      "duration": 4,
+      "text": "最高！じゃあ僕、伸びる動画の法則を今すぐ１００本リサーチしてきます！",
+      "duration": 3.5,
       "characterAction": "excited",
       "cameraWork": "close-up"
     },
     {
       "id": "line-10",
-      "speaker": "コデ",
-      "text": "普段の開発ワークフローそのままに、動画制作を回せるのが本当に熱いよね。",
+      "speaker": "コデくん",
+      "text": "また検索スイッチ入った……今は最小構成のテストを通すのが先だから止まって。",
       "duration": 4,
-      "characterAction": "nod",
-      "cameraWork": "bust"
+      "characterAction": "sweat",
+      "cameraWork": "medium"
     },
     {
       "id": "line-11",
       "speaker": "ジェミー",
-      "text": "テスト動画第3弾の今回も、Issueと連動してバッチリ台本が仕上がったよ！",
-      "duration": 4,
+      "text": "えーっ！でもこのテスト３が通ったら、次こそ本番１本目ですよね！？",
+      "duration": 3.5,
       "characterAction": "smile",
-      "cameraWork": "pan-in"
+      "cameraWork": "close-up"
     },
     {
       "id": "line-12",
-      "speaker": "コデ",
-      "text": "よし、あとはPRを確認してマージすれば、次の制作工程へ進めるね。",
+      "speaker": "コデくん",
+      "text": "そのはず……あ、ボスおじさんから新しい Issue が来たよ。",
       "duration": 3.5,
-      "characterAction": "nod",
+      "characterAction": "look-away",
       "cameraWork": "bust"
     },
     {
       "id": "line-13",
       "speaker": "ジェミー",
-      "text": "AIとの動画づくり、どこまで自動化できるかぜひ見届けてね！",
-      "duration": 3.5,
-      "characterAction": "wave",
+      "text": "わくわく！ついに記念すべき本番企画ですね！タイトルは！？",
+      "duration": 3,
+      "characterAction": "sparkle",
       "cameraWork": "close-up"
     },
     {
       "id": "line-14",
-      "speaker": "コデ",
-      "text": "テスト動画#3の感想や試してほしい企画は、ぜひコメント欄で教えてね！",
-      "duration": 4,
-      "characterAction": "smile",
-      "cameraWork": "two-shot"
+      "speaker": "コデくん",
+      "text": "『【テスト】テスト動画作成#4・念のため確認』……だって。",
+      "duration": 3.5,
+      "characterAction": "deadpan",
+      "cameraWork": "close-up"
+    },
+    {
+      "id": "line-15",
+      "speaker": "ジェミー",
+      "text": "まだテスト続くんかーい！一人開発室の明日はどっちだ！？",
+      "duration": 3.5,
+      "characterAction": "shock",
+      "cameraWork": "wide"
     }
   ]
 }
