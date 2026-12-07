@@ -1,0 +1,116 @@
+{
+  "issueNumber": 11,
+  "title": "【テスト】テスト動画生成#5",
+  "targetDurationSeconds": 32,
+  "hookOverlayText": "AIに動画制作を相談した結果…",
+  "dialogueLines": [
+    {
+      "id": "line-1",
+      "speaker": "ボスおじさん",
+      "text": "はぁ…動画づくり、もう無理だ…！",
+      "duration": 2.5,
+      "characterAction": "sigh",
+      "cameraWork": "close-up",
+      "motion": "zoom-in",
+      "effect": "none",
+      "audioPrompt": "深く疲れたため息まじりで、机に突っ伏すように弱音を吐く。SE：ため息",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing close-up of @char:boss holding his head in despair at the wooden boss desk, a computer monitor beside him showing a cluttered abstract video timeline with colorful blocks and no readable text, character positioned center to slightly upper-center, full-bleed wooden desk and office floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-2",
+      "speaker": "ジェミー",
+      "text": "ボス！そんな時はAIの僕にまかせてくださいよ！",
+      "duration": 3.5,
+      "characterAction": "excited",
+      "cameraWork": "two-shot",
+      "motion": "shake",
+      "effect": "flash-white",
+      "audioPrompt": "元気いっぱいに勢いよく飛び出して明るくアピールする。SE：キラーン",
+      "imagePrompt": "@char:jemy @char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing two-shot inside @bg:dev-room, @char:jemy bursting energetically from the right side pointing one finger upward with a bright confident grin, while @char:boss leans back in surprise at the wooden boss desk behind him, characters framed center to upper-center, full-bleed wooden flooring and furniture extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-3",
+      "speaker": "ボスおじさん",
+      "text": "おお、助かる！じゃあ今日の短い動画、手伝ってくれるか？",
+      "duration": 3.5,
+      "characterAction": "smile",
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "audioPrompt": "ホッと表情が明るくなり、期待を込めて前のめりに頼む",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:boss leaning forward over the wooden boss desk with a relieved hopeful smile inside @bg:dev-room, cafe corner and bookshelf visible in the background, character positioned center to slightly upper-center, full-bleed wooden desk and floor extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-4",
+      "speaker": "ジェミー",
+      "text": "もちろんです！まず自動で動画ができる秘密基地を作りましょう！",
+      "duration": 4,
+      "characterAction": "sparkle",
+      "cameraWork": "bust",
+      "motion": "zoom-in",
+      "effect": "speedline-yellow",
+      "audioPrompt": "目をキラキラさせながら壮大な計画をノリノリで宣言する",
+      "imagePrompt": "@char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:jemy spreading both arms wide with sparkling excited eyes in front of the whiteboard and bookshelf in @bg:dev-room, whiteboard showing simple abstract doodle arrows and boxes with no text, character positioned center to slightly upper-center, full-bleed wooden floor extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-5",
+      "speaker": "ボスおじさん",
+      "text": "いや秘密基地って大げさだな！普通に1本作ればよくないか？",
+      "duration": 3.5,
+      "characterAction": "sweat",
+      "cameraWork": "two-shot",
+      "motion": "none",
+      "effect": "none",
+      "audioPrompt": "少し呆れつつ、冷静に現実路線へ引き戻そうとツッコむ",
+      "imagePrompt": "@char:boss @char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing two-shot in the center of @bg:dev-room, @char:boss waving a hand with an exasperated sweat-drop expression trying to calm things down, while @char:jemy stands beside him beaming enthusiastically and completely unfazed, characters positioned center to upper-center, full-bleed wooden flooring and office furniture extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-6",
+      "speaker": "ジェミー",
+      "text": "ダメです！もっと楽する仕組みを、いま徹底的に調べますね！",
+      "duration": 4,
+      "characterAction": "excited",
+      "cameraWork": "close-up",
+      "motion": "shake",
+      "effect": "speedline-yellow",
+      "audioPrompt": "「調べる」スイッチが完全に入り、早口でテンション最高潮に暴走する",
+      "imagePrompt": "@char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level close-up of @char:jemy typing furiously on a keyboard at the right-foreground triple-monitor dev desk in @bg:dev-room with blazing excited eyes and intense enthusiasm, monitors glowing with colorful abstract graphs and windows without readable text, character positioned center to upper-center, full-bleed desk and floor extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-7",
+      "speaker": "ボスおじさん",
+      "text": "おい、あれから3日たったぞ。肝心の動画はできたのか？",
+      "duration": 3.5,
+      "characterAction": "deadpan",
+      "cameraWork": "medium",
+      "motion": "none",
+      "effect": "none",
+      "audioPrompt": "腕を組んでジト目で呆れながら淡々と確認する",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing medium shot of @char:boss standing on the wide wooden floor of @bg:dev-room with arms crossed and a flat unimpressed deadpan stare, coffee cup on the cafe corner and boss desk in the background, character positioned center to upper-center, full-bleed wooden floor extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-8",
+      "speaker": "ジェミー",
+      "text": "動画はまだゼロ秒です！でも作る道具は完璧にできました！",
+      "duration": 3.5,
+      "characterAction": "proud",
+      "cameraWork": "close-up",
+      "motion": "closeup-zoom",
+      "effect": "flash-white",
+      "audioPrompt": "まったく悪びれず、胸を張って満面のドヤ顔で報告する",
+      "imagePrompt": "@char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing close-up of @char:jemy puffing out his chest with a triumphant proud grin and giving a big thumbs-up in front of the glowing triple-monitor dev desk in @bg:dev-room, screens showing colorful abstract buttons and gauges with no readable text, character positioned center to upper-center, full-bleed desk and wooden floor extending to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-9",
+      "speaker": "ボスおじさん",
+      "text": "本編が1ミリも進んでないじゃないか！誰かこのAI止めてくれー！",
+      "duration": 4,
+      "characterAction": "shock",
+      "cameraWork": "wide",
+      "motion": "shake",
+      "effect": "speedline-yellow",
+      "audioPrompt": "両手を上げて全力でズッコケるようにツッコみ絶叫するオチ",
+      "imagePrompt": "@char:boss @char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing wide shot of the entire @bg:dev-room office showing the wooden boss desk at center back, cafe corner at back left, white desk with pink chair at front left, bookshelf and whiteboard at back right, and triple-monitor desk with sofa at front right; in the center wooden floor area, @char:boss throws both hands up shouting in comical panic while @char:jemy carefree poses with a peace sign beside him, characters positioned center to upper-center, full-bleed wooden floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    }
+  ]
+}
