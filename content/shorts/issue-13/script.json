@@ -1,677 +1,131 @@
 {
   "issueNumber": 13,
+  "episodeNumber": "EP005",
+  "scheduledPublishAt": "2026-12-08 23:00",
   "title": "【悲報】AI動画ツール作りに夢中で、肝心の動画が0秒になった男ｗ #Shorts #AIあるある #一人開発室",
-  "issueTitle": "【テスト】テスト動画生成#6",
-  "publishTarget": "youtube-shorts",
-  "aspectRatio": "9:16",
-  "targetDurationSeconds": 30,
-  "estimatedTotalDurationSeconds": 30,
-  "episodeMeta": {
-    "seriesName": "一人開発室（Solo Dev Room）",
-    "episodeCode": "EP005",
-    "episodeNumber": 5,
-    "scheduledPublishAt": "2026-12-08T23:00:00+09:00",
-    "youtubeTitle": "【悲報】AI動画ツール作りに夢中で、肝心の動画が0秒になった男ｗ #Shorts #AIあるある #一人開発室",
-    "theme": "AIの失敗ではなく、AI（ジェミー）と人間（ボスおじさん）が意気投合した結果、ツール開発に夢中になり本来の目的（動画本編・Webサービス開発）を見失う話。",
-    "fixedCast": [
-      {
-        "id": "boss",
-        "name": "ボスおじさん",
-        "alias": "@char:boss"
-      },
-      {
-        "id": "chappy",
-        "name": "チャッピー",
-        "alias": "@char:chappy"
-      },
-      {
-        "id": "jemy",
-        "name": "ジェミー",
-        "alias": "@char:jemy"
-      }
-    ],
-    "worldBackgroundAlias": "@bg:dev-room"
-  },
-  "eyecatchSpec": {
-    "cutId": "line-0",
-    "cutLabel": "Cut #0",
-    "purpose": "冒頭アイキャッチ兼YouTube Shortsサムネイル",
-    "startTimeSeconds": 0,
-    "endTimeSeconds": 0.6,
-    "durationSeconds": 0.6,
-    "canvas": {
-      "width": 1080,
-      "height": 1920
-    },
-    "motion": {
-      "type": "zoom-in",
-      "scaleFrom": 1,
-      "scaleTo": 1.05,
-      "easing": "easeOut"
-    },
-    "backgroundLayer": {
-      "source": "content/shorts/issue-13/assets/media_studio_ui_full.png",
-      "description": "media-studio のUI画面背景（周辺暗めビネットでタイトル視認性を確保）"
-    },
-    "foregroundLayer": {
-      "description": "メインカット（ボスおじさん・ジェミー・チャッピーの3名リアクション構図）を中央〜やや上寄りに合成"
-    },
-    "titleOverlay": {
-      "placement": "top-safe-zone",
-      "safeZoneBoxPx": {
-        "x": 80,
-        "y": 180,
-        "width": 920,
-        "height": 340
-      },
-      "lines": [
-        {
-          "text": "【悲報】ツール作りに夢中で",
-          "fontSizePx": 76,
-          "fontWeight": 900,
-          "color": "#FDE047",
-          "badgeColor": "#EF4444",
-          "strokeColor": "#09090B",
-          "strokeWidthPx": 14,
-          "align": "center"
-        },
-        {
-          "text": "本編0秒になった男ｗ",
-          "fontSizePx": 88,
-          "fontWeight": 900,
-          "color": "#FFFFFF",
-          "highlightToken": "0秒",
-          "highlightColor": "#FDE047",
-          "strokeColor": "#09090B",
-          "strokeWidthPx": 16,
-          "align": "center"
-        }
-      ]
-    },
-    "audio": {
-      "voice": null,
-      "sfxLabel": "ジャジャン！（短いジングル）",
-      "expectedSfxFile": "content/shorts/issue-13/audio/sfx/jajan.wav",
-      "sfxOffsetSeconds": 0
-    }
-  },
-  "voiceSynthesisSpec": {
-    "version": 1,
-    "primaryEngines": [
-      "gemini-tts-batch",
-      "VOICEVOX"
-    ],
-    "outputDirectory": "content/shorts/issue-13/audio",
-    "audioFormat": {
-      "container": "wav",
-      "sampleRateHz": 24000,
-      "bitDepth": 16,
-      "channels": 1,
-      "targetLufs": -14,
-      "truePeakDbtp": -1,
-      "trimLeadingSilence": true,
-      "cut1LeadingSilenceMs": 0,
-      "cut5TrailingSilentBeatSeconds": 0.8
-    },
-    "speakers": {
-      "ボスおじさん": {
-        "speakerId": "boss",
-        "alias": "@char:boss",
-        "avatar": "🕶️",
-        "googleVoice": "Brio",
-        "voicevoxSpeakerId": 13,
-        "baseStyle": "アニメの悪の組織のボス気取りな個人開発者のおじさん風。少し大げさにドヤ顔をしたり、焦ったりする、愛嬌のあるコミカルな演技で読み上げてください。"
-      },
-      "チャッピー": {
-        "speakerId": "chappy",
-        "alias": "@char:chappy",
-        "avatar": "🎧",
-        "googleVoice": "Aoede",
-        "voicevoxSpeakerId": 3,
-        "baseStyle": "テンションが高くてノリのいい明るい陽キャ女子風。相手を乗せたり煽ったりして面白がる、軽快で弾むような口調で読み上げてください。"
-      },
-      "ジェミー": {
-        "speakerId": "jemy",
-        "alias": "@char:jemy",
-        "avatar": "✨",
-        "googleVoice": "Puck",
-        "voicevoxSpeakerId": 8,
-        "baseStyle": "明るくエネルギッシュで年齢不詳な陽キャキャラ風。好奇心旺盛で、「調べる」「検索」というワードに過剰反応してノリノリで暴走するテンションで。"
-      }
-    }
-  },
-  "assetChecklist": [
-    {
-      "id": "asset-ui-full",
-      "category": "background_ui",
-      "required": true,
-      "path": "content/shorts/issue-13/assets/media_studio_ui_full.png",
-      "description": "media-studio UI全体スクリーンショット（Cut #0 背景・Cut #1〜#2 開発画面紹介用）",
-      "usedInCuts": [
-        "Cut #0",
-        "Cut #1",
-        "Cut #2"
-      ]
-    },
-    {
-      "id": "asset-ui-sidebar-tests",
-      "category": "background_ui",
-      "required": true,
-      "path": "content/shorts/issue-13/assets/media_studio_sidebar_tests.png",
-      "description": "media-studio 左側リストに並ぶ『【テスト】テスト動画作成#1〜#4』赤枠ズーム強調用スクリーンショット",
-      "usedInCuts": [
-        "Cut #3"
-      ]
-    },
-    {
-      "id": "asset-char-boss",
-      "category": "character_sheet",
-      "required": true,
-      "alias": "@char:boss",
-      "path": "assets/characters/boss/boss_character_sheet.png",
-      "description": "ボスおじさん キャラクターシート（ドヤ顔・高笑い・焦り冷や汗・不満げ表情）",
-      "usedInCuts": [
-        "Cut #0",
-        "Cut #1",
-        "Cut #2",
-        "Cut #4",
-        "Cut #5"
-      ]
-    },
-    {
-      "id": "asset-char-chappy",
-      "category": "character_sheet",
-      "required": true,
-      "alias": "@char:chappy",
-      "path": "assets/characters/chappy/chappy_character_sheet.png",
-      "description": "チャッピー キャラクターシート（詰め寄り・ジト目ツッコミ・ため息呆れ・無言で天を仰ぐ）",
-      "usedInCuts": [
-        "Cut #0",
-        "Cut #1",
-        "Cut #3",
-        "Cut #5"
-      ]
-    },
-    {
-      "id": "asset-char-jemy",
-      "category": "character_sheet",
-      "required": true,
-      "alias": "@char:jemy",
-      "path": "assets/characters/gemmy/jemy_character_sheet.png",
-      "description": "ジェミー キャラクターシート（キラキラ興奮・無邪気な追い打ち・満面の笑み）",
-      "usedInCuts": [
-        "Cut #0",
-        "Cut #2",
-        "Cut #4",
-        "Cut #5"
-      ]
-    },
-    {
-      "id": "asset-bg-dev-room",
-      "category": "background",
-      "required": true,
-      "alias": "@bg:dev-room",
-      "path": "assets/backgrounds/studio_bg_topdown.png",
-      "description": "一人開発室 共通背景（中央奥ボスデスク・右手前トリプルモニター開発デスク等）",
-      "usedInCuts": [
-        "Cut #1",
-        "Cut #2",
-        "Cut #3",
-        "Cut #4",
-        "Cut #5"
-      ]
-    },
-    {
-      "id": "asset-sfx-jajan",
-      "category": "sfx",
-      "required": true,
-      "path": "content/shorts/issue-13/audio/sfx/jajan.wav",
-      "description": "SE「ジャジャン！」（Cut #0 短いジングル・0.6秒以内）",
-      "usedInCuts": [
-        "Cut #0"
-      ]
-    },
-    {
-      "id": "asset-sfx-gaan",
-      "category": "sfx",
-      "required": true,
-      "path": "content/shorts/issue-13/audio/sfx/gaan.wav",
-      "description": "SE「ガーン！」（Cut #3 テスト動画リスト赤枠強調）",
-      "usedInCuts": [
-        "Cut #3"
-      ]
-    },
-    {
-      "id": "asset-sfx-chin",
-      "category": "sfx",
-      "required": true,
-      "path": "content/shorts/issue-13/audio/sfx/chin.wav",
-      "description": "SE「チーン…」（Cut #5 無言で天を仰ぐ0.8秒オチ）",
-      "usedInCuts": [
-        "Cut #5"
-      ]
-    }
-  ],
+  "description": "AIと人間が意気投合した結果、本来の目的を見失う「一人開発室」の日常です。\n\n▼ 制作の裏側・開発ログ（note）\nhttps://note.com/brave_echium7688\n\n---\n※この物語はフィクションです。登場するキャラクターは架空のものですが、開発の迷走については、残念ながら実話に基づいています。\n※動画制作の効率化には成功しました。動画制作が進んだとは言っていません。\n\n#Shorts #AIあるある #一人開発室 #個人開発 #生成AI #Gemini",
+  "targetDurationSeconds": 32,
+  "hookOverlayText": "AIと意気投合した結果、動画が0秒に…",
   "dialogueLines": [
     {
-      "id": "line-0",
-      "cutNumber": 0,
-      "cutTitle": "【新実験】アイキャッチ（サムネ兼用）",
-      "timecode": "00:00.0 - 00:00.6",
-      "speaker": "アイキャッチ",
-      "speakerId": "eyecatch",
-      "speakerAvatar": "🎬",
-      "text": "",
-      "readingText": "",
-      "duration": 0.6,
-      "audioDuration": "0.6s",
-      "voiceStatus": "ready",
-      "hasVoice": false,
-      "characterAction": "eyecatch-pose",
-      "cameraWork": "zoom-in-100-to-105",
-      "motion": "slow-zoom",
-      "effect": "flash-white",
-      "textAnimation": "none",
-      "sfxLabel": "ジャジャン！（短いジングル）",
-      "sfxVolume": 0.9,
-      "sfxOffset": 0,
-      "audioPrompt": "【音声なし・SEのみ】0.0〜0.6秒のアイキャッチ。短いジングルSE「ジャジャン！」のみ再生。特大2段タイトルは動画合成レイヤー（上部セーフゾーン）で重ねる。",
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Eyecatch main key visual featuring @char:boss posing proudly in the center holding a glowing laptop, @char:jemy sparkling excitedly on the right, and @char:chappy looking exasperated with sweatdrop on the left, inside @bg:dev-room with a dark modern studio UI monitor glow behind them. Low eye-level front angle, character faces and main action positioned in the center to slightly upper-center safe zone leaving clean headroom at the top for external overlay. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
       "id": "line-1",
-      "cutNumber": 1,
-      "cutTitle": "無音ゼロ・いきなり核心",
-      "timecode": "00:00.6 - 00:02.1",
       "speaker": "チャッピー",
-      "speakerId": "chappy",
-      "speakerAvatar": "🎧",
-      "text": "で、結局動画は何秒できたの？",
-      "readingText": "で、けっきょくどうがはなんびょうできたの？",
-      "duration": 1.5,
-      "audioDuration": "1.5s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "question-press",
+      "text": "えっボス、今月の動画、まだゼロ秒なの！？",
+      "duration": 2.3,
+      "characterAction": "shock",
       "cameraWork": "close-up",
-      "motion": "closeup-zoom",
-      "effect": "none",
-      "textAnimation": "pop",
-      "audioPrompt": "【冒頭無音ゼロ厳守・いきなり核心】前置きなし・冒頭無音0msでスパッと入る。「で、」を食い気味に出し、「結局動画は何秒できたの？」を明るくもズバッと核心を突くテンポで問い詰める。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-1.wav",
-        "trimLeadingSilenceMs": 0,
-        "geminiTts": {
-          "voice": "Aoede",
-          "direction": "冒頭の無音を作らず食い気味に。明るく軽快だがズバッと核心を突いて詰め寄る口調で"
-        },
-        "voicevox": {
-          "speakerId": 3,
-          "speedScale": 1.12
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Close-up of @char:chappy leaning forward curiously with hands on hips and a sharp teasing smile, asking directly toward camera inside @bg:dev-room (wooden boss desk and triple-monitor setup visible behind). Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "motion": "shake",
+      "effect": "flash-white",
+      "audioPrompt": "目を見開いて驚きつつ、明るく勢いよくツッコむ冒頭フック。SE：ガーン",
+      "imagePrompt": "@char:chappy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing close-up of @char:chappy looking wide-eyed in comical shock with both hands raised near her cheeks inside @bg:dev-room, the wooden boss desk and cafe corner visible softly behind her, character positioned center to slightly upper-center, full-bleed wooden floor and office furniture extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
       "id": "line-2",
-      "cutNumber": 1,
-      "cutTitle": "無音ゼロ・いきなり核心",
-      "timecode": "00:02.1 - 00:04.5",
       "speaker": "ボスおじさん",
-      "speakerId": "boss",
-      "speakerAvatar": "🕶️",
-      "text": "見ろチャッピー！台本も音声も、全部ここで管理できるんだぞ！",
-      "readingText": "みろチャッピー！だいほんもおんせいも、ぜんぶここでかんりできるんだぞ！",
-      "duration": 2.4,
-      "audioDuration": "2.4s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "proud-showoff",
+      "text": "違うんだ！動画づくりを自動化する最強ツールができた！",
+      "duration": 3.2,
+      "characterAction": "proud",
       "cameraWork": "bust",
       "motion": "zoom-in",
       "effect": "speedline-yellow",
-      "textAnimation": "pop",
-      "audioPrompt": "質問には答えず、自慢の自作ツールをドヤ顔で見せびらかすテンション。「見ろチャッピー！」を元気よく張り、「全部ここで管理できるんだぞ！」を少し大げさに得意げに言い切る。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-2.wav",
-        "geminiTts": {
-          "voice": "Brio",
-          "direction": "質問を華麗にスルーしてドヤ顔で自作ツールを自慢する、少し大げさで愛嬌のあるおじさん口調で"
-        },
-        "voicevox": {
-          "speakerId": 13,
-          "speedScale": 1.1
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:boss puffing out his chest with a proud smug grin, dramatically gesturing toward the glowing triple-monitor developer desk in @bg:dev-room. Low eye-level front angle, character positioned in the center to slightly upper-center safe zone with the wooden floor and desks fully drawn to the bottom edge. Full-bleed edge-to-edge background with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "audioPrompt": "悪の組織のボス気取りで少し大げさにドヤ顔しながら自慢気に言い張る。SE：ドドン",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:boss leaning forward proudly over the center-back wooden boss desk in @bg:dev-room with a smug triumphant grin and pointing one finger up, brown leather chair behind him and bookshelf and whiteboard visible on the right back wall, character positioned center to slightly upper-center, full-bleed wooden desk and flooring extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
       "id": "line-3",
-      "cutNumber": 2,
-      "cutTitle": "UIのガチさを見せつける",
-      "timecode": "00:04.5 - 00:07.0",
       "speaker": "ジェミー",
-      "speakerId": "jemy",
-      "speakerAvatar": "✨",
-      "text": "すごい！これならボタン一つでバズり動画が量産できますね！",
-      "readingText": "すごい！これならボタンひとつでバズりどうががりょうさんできますね！",
-      "duration": 2.5,
-      "audioDuration": "2.5s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "sparkle-excited",
+      "text": "最新AIを検索してつないで、専用スタジオ作っちゃいました！",
+      "duration": 3.5,
+      "characterAction": "excited",
       "cameraWork": "bust",
       "motion": "zoom-in",
-      "effect": "speedline-yellow",
-      "textAnimation": "pop",
-      "audioPrompt": "目をキラキラさせて完全にノリノリのハイテンション。「すごい！」で弾けるように入り、「ボタン一つでバズり動画が量産できますね！」をワクワク全開で速めに話す。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-3.wav",
-        "geminiTts": {
-          "voice": "Puck",
-          "direction": "目を輝かせて大興奮、ボスと意気投合してノリノリで盛り上げる陽キャトーンで"
-        },
-        "voicevox": {
-          "speakerId": 8,
-          "speedScale": 1.12
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:jemy with sparkling starry eyes and both fists raised excitedly beside the triple-monitor developer desk in @bg:dev-room, admiring the glowing studio interface on the screen (abstract UI panels without readable text). Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "effect": "none",
+      "audioPrompt": "『検索』ワードにノリノリで目を輝かせながらエネルギッシュに報告する。SE：キラーン",
+      "imagePrompt": "@char:jemy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:jemy beaming with starry excited eyes and presenting toward the right-foreground triple-monitor dev desk in @bg:dev-room, screens glowing with colorful abstract UI panels and timelines without any readable text, sofa and bookshelf visible nearby, character positioned center to slightly upper-center, full-bleed desk and wooden floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
       "id": "line-4",
-      "cutNumber": 2,
-      "cutTitle": "UIのガチさを見せつける",
-      "timecode": "00:07.0 - 00:09.5",
-      "speaker": "ボスおじさん",
-      "speakerId": "boss",
-      "speakerAvatar": "🕶️",
-      "text": "ふっふっふ、もう手作業でファイル管理する時代は終わりだ！",
-      "readingText": "ふっふっふ、もうてさぎょうでファイルかんりするじだいはおわりだ！",
-      "duration": 2.5,
-      "audioDuration": "2.5s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "villain-laugh",
+      "speaker": "チャッピー",
+      "text": "すごーい！でもそれ、普通の動画より大変じゃない？",
+      "duration": 3.5,
+      "characterAction": "thinking",
       "cameraWork": "two-shot",
-      "motion": "slow-zoom",
+      "motion": "none",
       "effect": "none",
-      "textAnimation": "slide-up",
-      "audioPrompt": "悪の組織のボス気取りで「ふっふっふ」とコミカルに笑い、胸を張って「時代は終わりだ！」と決め台詞っぽく締める。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-4.wav",
-        "geminiTts": {
-          "voice": "Brio",
-          "direction": "悪の組織のボス気取りで「ふっふっふ」と得意げに笑い、大げさに宣言するように"
-        },
-        "voicevox": {
-          "speakerId": 13,
-          "speedScale": 1.08
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Two-shot of @char:boss laughing proudly with arms crossed in villain-boss style and @char:jemy nodding enthusiastically next to him in front of the wooden boss desk and triple-monitor setup in @bg:dev-room. Low eye-level front angle, characters positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "audioPrompt": "前半は陽キャらしく明るく褒め、後半は首をかしげて素朴に核心を突く",
+      "imagePrompt": "@char:chappy @char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing two-shot on the wide wooden floor of @bg:dev-room, @char:chappy tilting her head with a finger on her chin looking playfully skeptical near the front-left white desk with pink chair, while @char:boss stands beside the wooden boss desk looking proudly satisfied, characters positioned center to slightly upper-center, full-bleed wooden flooring and office furniture extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
       "id": "line-5",
-      "cutNumber": 3,
-      "cutTitle": "「テスト動画」の文字を赤枠強調（UIフォーカス）",
-      "timecode": "00:09.5 - 00:12.0",
-      "speaker": "演出 / SE",
-      "speakerId": "sfx-insert",
-      "speakerAvatar": "🚨",
-      "text": "",
-      "readingText": "",
-      "duration": 2.5,
-      "audioDuration": "2.5s",
-      "voiceStatus": "ready",
-      "hasVoice": false,
-      "characterAction": "ui-red-box-zoom",
-      "cameraWork": "closeup-zoom",
-      "motion": "closeup-zoom",
-      "effect": "speedline-blue",
-      "textAnimation": "none",
-      "sfxLabel": "ガーン！",
-      "sfxVolume": 1,
-      "sfxOffset": 0,
-      "audioPrompt": "【音声なし・SEのみ】media-studio 左側リストに並ぶ『【テスト】テスト動画作成#1〜#4』を赤枠で大きくズームアップする演出。開始0.0秒でSE「ガーン！」を鳴らし、2.5秒間しっかり視認させる。実映像編集時はスクリーンショット素材（media_studio_sidebar_tests.png）を配置する。",
-      "imagePrompt": "Cute modern Japanese anime style, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Dramatic close-up of a dark-theme developer monitor on the triple-monitor desk inside @bg:dev-room, no people, showing a glowing abstract sidebar list highlighted with a bold red focus frame graphic (placeholder for real media-studio UI screenshot composite). Low eye-level front angle, focal monitor centered slightly upper-center. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
-      "id": "line-6",
-      "cutNumber": 3,
-      "cutTitle": "「テスト動画」の文字を赤枠強調（ツッコミ）",
-      "timecode": "00:12.0 - 00:16.0",
-      "speaker": "チャッピー",
-      "speakerId": "chappy",
-      "speakerAvatar": "🎧",
-      "text": "……ねぇ、作った動画、全部テストじゃん。",
-      "readingText": "……ねぇ、つくったどうが、ぜんぶテストじゃん。",
-      "duration": 4,
-      "audioDuration": "4.0s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "deadpan-point",
-      "cameraWork": "close-up",
-      "motion": "slow-zoom",
-      "effect": "none",
-      "textAnimation": "fade",
-      "audioPrompt": "冒頭に0.4秒ほど呆れた「……」の間を置いてから、普段のハイテンションをすっと落とし、冷静なジト目で「ねぇ、作った動画、全部テストじゃん。」と淡々と突き刺す。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-6.wav",
-        "geminiTts": {
-          "voice": "Aoede",
-          "direction": "普段の元気なトーンを落として、ジト目で呆れながら冷静に事実を突きつける口調で"
-        },
-        "voicevox": {
-          "speakerId": 3,
-          "speedScale": 0.98
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Close-up of @char:chappy with half-closed deadpan eyes and an unimpressed flat mouth, pointing sideways toward the developer monitor inside @bg:dev-room. Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
-      "id": "line-7",
-      "cutNumber": 4,
-      "cutTitle": "本末転倒の自白",
-      "timecode": "00:16.0 - 00:18.8",
       "speaker": "ボスおじさん",
-      "speakerId": "boss",
-      "speakerAvatar": "🕶️",
-      "text": "いや、動作確認が大事でだな……実は本編はまだ0秒……。",
-      "readingText": "いや、どうさかくにんがだいじでだな……じつはほんぺんはまだぜろびょう……。",
-      "duration": 2.8,
-      "audioDuration": "2.8s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "sweat-avert-eyes",
-      "cameraWork": "bust",
-      "motion": "shake",
-      "effect": "none",
-      "textAnimation": "fade",
-      "audioPrompt": "前半「いや、動作確認が大事でだな……」は少し早口で言い訳気味に、後半「実は本編はまだ0秒……」は声が小さくなりフェードアウト気味にボソッと白状する。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-7.wav",
-        "geminiTts": {
-          "voice": "Brio",
-          "direction": "冷や汗をかきながら焦って言い訳し、後半は気まずそうに声が小さくなるコミカルな演技で"
-        },
-        "voicevox": {
-          "speakerId": 13,
-          "speedScale": 1.05
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:boss sweating nervously with a big anime sweatdrop, averting his eyes and awkwardly scratching the back of his head in @bg:dev-room in front of the wooden boss desk. Low eye-level front angle, character positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
-      "id": "line-8",
-      "cutNumber": 4,
-      "cutTitle": "本末転倒の自白",
-      "timecode": "00:18.8 - 00:21.5",
-      "speaker": "ジェミー",
-      "speakerId": "jemy",
-      "speakerAvatar": "✨",
-      "text": "しかも、もともと作ってたWebサービスの開発も止まってますよね？",
-      "readingText": "しかも、もともとつくってたウェブサービスのかいはつもとまってますよね？",
-      "duration": 2.7,
-      "audioDuration": "2.7s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "innocent-tilt",
-      "cameraWork": "bust",
-      "motion": "zoom-in",
-      "effect": "none",
-      "textAnimation": "slide-up",
-      "audioPrompt": "悪気ゼロの無邪気な笑顔でサラッと致命傷の追い打ちをかける。「しかも、」を明るく弾ませ、「止まってますよね？」を可愛く首を傾げるように上げる。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-8.wav",
-        "geminiTts": {
-          "voice": "Puck",
-          "direction": "悪気のない無邪気な明るさで、ニコニコしながら痛いところをサラッと突く口調で"
-        },
-        "voicevox": {
-          "speakerId": 8,
-          "speedScale": 1.1
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:jemy tilting his head with an innocent cheerful smile and raised index finger, casually adding fuel to the fire while @char:boss flinches in the background inside @bg:dev-room. Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
-      "id": "line-9",
-      "cutNumber": 5,
-      "cutTitle": "決定版オチ",
-      "timecode": "00:21.5 - 00:24.3",
-      "speaker": "チャッピー",
-      "speakerId": "chappy",
-      "speakerAvatar": "🎧",
-      "text": "……ボス、効率化って知ってます？",
-      "readingText": "……ボス、こうりつかってしってます？",
-      "duration": 2.8,
-      "audioDuration": "2.8s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "deep-sigh",
-      "cameraWork": "close-up",
-      "motion": "slow-zoom",
-      "effect": "none",
-      "textAnimation": "fade",
-      "audioPrompt": "冒頭に小さな深い溜息（「はぁ……」のニュアンス）を乗せてから、心底呆れたように落ち着いた声で「ボス、効率化って知ってます？」と静かに問いかける。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-9.wav",
-        "geminiTts": {
-          "voice": "Aoede",
-          "direction": "深くため息をついてから、心底呆れ果てた冷静なトーンでボソッと問いかけるように"
-        },
-        "voicevox": {
-          "speakerId": 3,
-          "speedScale": 0.96
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:chappy letting out an exhausted sigh with one hand on her forehead and half-closed tired eyes inside @bg:dev-room near the white desk and pink chair. Low eye-level front angle, character positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
-    },
-    {
-      "id": "line-10",
-      "cutNumber": 5,
-      "cutTitle": "決定版オチ",
-      "timecode": "00:24.3 - 00:26.1",
-      "speaker": "ボスおじさん",
-      "speakerId": "boss",
-      "speakerAvatar": "🕶️",
-      "text": "だってジェミーが……",
-      "readingText": "だってジェミーが……",
-      "duration": 1.8,
-      "audioDuration": "1.8s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "pout-blame",
+      "text": "いや、ジェミーと話してたら『自動生成も欲しいな』って！",
+      "duration": 3.3,
+      "characterAction": "smile",
       "cameraWork": "bust",
       "motion": "none",
       "effect": "none",
-      "textAnimation": "slide-up",
-      "audioPrompt": "子どもが怒られたときのように少し拗ねて不満げに、語尾を濁して「だってジェミーが……」と言い訳する。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-10.wav",
-        "geminiTts": {
-          "voice": "Brio",
-          "direction": "子どもっぽく拗ねて不満げに、責任転嫁しながらモゴモゴ言い訳する演技で"
-        },
-        "voicevox": {
-          "speakerId": 13,
-          "speedScale": 1.04
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. @char:boss pouting sulkily like a scolded kid, pointing a finger sideways to blame @char:jemy inside @bg:dev-room. Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "audioPrompt": "楽しそうに開発の盛り上がりを振り返りながら、目を輝かせて語る",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:boss smiling happily with sparkling curiosity in the middle of @bg:dev-room, gesturing enthusiastically with both hands, wooden boss desk and back-left cafe corner visible behind him, character positioned center to slightly upper-center, full-bleed wooden floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
-      "id": "line-11",
-      "cutNumber": 5,
-      "cutTitle": "決定版オチ",
-      "timecode": "00:26.1 - 00:29.2",
+      "id": "line-6",
       "speaker": "ジェミー",
-      "speakerId": "jemy",
-      "speakerAvatar": "✨",
-      "text": "でも、素晴らしい制作環境ができましたね！",
-      "readingText": "でも、すばらしいせいさくかんきょうができましたね！",
-      "duration": 3.1,
-      "audioDuration": "3.1s",
-      "voiceStatus": "pending",
-      "hasVoice": true,
-      "characterAction": "big-radiant-smile",
-      "cameraWork": "close-up",
-      "motion": "closeup-zoom",
+      "text": "僕も『音声とプレビューも入れましょう！』って乗っちゃって！",
+      "duration": 3.4,
+      "characterAction": "sparkle",
+      "cameraWork": "two-shot",
+      "motion": "zoom-in",
       "effect": "flash-white",
-      "textAnimation": "pop",
-      "audioPrompt": "反省の色ゼロ、最高にポジティブな満面の笑みで「でも、素晴らしい制作環境ができましたね！」とキラキラ明るく言い切る。",
-      "voiceSynthesis": {
-        "expectedOutputFile": "content/shorts/issue-13/audio/line-11.wav",
-        "geminiTts": {
-          "voice": "Puck",
-          "direction": "満面の笑みで一切反省せず、心からポジティブでキラキラした達成感たっぷりの声で"
-        },
-        "voicevox": {
-          "speakerId": 8,
-          "speedScale": 1.06
-        }
-      },
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Close-up of @char:jemy beaming with a dazzling, carefree radiant smile, giving two enthusiastic thumbs-up surrounded by soft sparkle effects inside @bg:dev-room. Low eye-level front angle, character face positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "audioPrompt": "ボスと完全に意気投合してテンション最高潮で弾むように話す。SE：キラキラ",
+      "imagePrompt": "@char:jemy @char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing two-shot in front of the right-back whiteboard and bookshelf in @bg:dev-room, @char:jemy and @char:boss excitedly raising hands together in high-five camaraderie with huge joyful grins, whiteboard filled with colorful abstract boxes and arrows with no readable text, characters positioned center to slightly upper-center, full-bleed wooden floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     },
     {
-      "id": "line-12",
-      "cutNumber": 5,
-      "cutTitle": "決定版オチ（最後の無言0.8秒厳守）",
-      "timecode": "00:29.2 - 00:30.0",
+      "id": "line-7",
+      "speaker": "ボスおじさん",
+      "text": "おかげで効率化は大成功だ！ふはは、完璧な基盤だろう！",
+      "duration": 3.3,
+      "characterAction": "proud",
+      "cameraWork": "close-up",
+      "motion": "zoom-in",
+      "effect": "speedline-yellow",
+      "audioPrompt": "腰に手を当てて高笑いするコミカルな悪のボス風ドヤ演技",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing close-up of @char:boss standing with hands on his hips laughing boastfully with dramatic comical pride inside @bg:dev-room, wooden boss desk and triple-monitor desk glowing warmly in the background, character positioned center to slightly upper-center, full-bleed wooden floor and furniture extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-8",
       "speaker": "チャッピー",
-      "speakerId": "chappy",
-      "speakerAvatar": "🎧",
-      "text": "",
-      "readingText": "",
-      "duration": 0.8,
-      "audioDuration": "0.8s",
-      "voiceStatus": "ready",
-      "hasVoice": false,
-      "strictSilentBeatSeconds": 0.8,
-      "characterAction": "look-up-speechless",
+      "text": "で、肝心の動画とWebサービスは、どれくらい進んだの？",
+      "duration": 3.3,
+      "characterAction": "deadpan",
+      "cameraWork": "close-up",
+      "motion": "none",
+      "effect": "none",
+      "audioPrompt": "スッと真顔になって冷静に現実を突きつけるツッコミ。SE：シーン",
+      "imagePrompt": "@char:chappy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing close-up of @char:chappy crossing her arms with a calm deadpan half-lidded stare inside @bg:dev-room, front-left white desk with plushie and back-left cafe corner visible behind her, character positioned center to slightly upper-center, full-bleed wooden floor and office furniture extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-9",
+      "speaker": "ボスおじさん",
+      "text": "……動画はゼロ秒。サービスも一行も書いてない。",
+      "duration": 3,
+      "characterAction": "sweat",
+      "cameraWork": "bust",
+      "motion": "none",
+      "effect": "none",
+      "audioPrompt": "一瞬の間を置いてから冷や汗をかきつつボソッと力なく認める。SE：チーン",
+      "imagePrompt": "@char:boss @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing bust shot of @char:boss frozen stiff with a comical sweat drop on his temple and a deflated sheepish expression near the center-back wooden boss desk in @bg:dev-room, slightly muted comedic mood lighting while keeping warm studio colors, character positioned center to slightly upper-center, full-bleed wooden desk and floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
+    },
+    {
+      "id": "line-10",
+      "speaker": "ジェミー",
+      "text": "効率化には成功しました！本編が進んだとは言ってません！",
+      "duration": 3.2,
+      "characterAction": "smile",
       "cameraWork": "wide",
-      "motion": "slow-zoom",
-      "effect": "speedline-blue",
-      "textAnimation": "none",
-      "sfxLabel": "チーン…",
-      "sfxVolume": 0.95,
-      "sfxOffset": 0,
-      "audioPrompt": "【セリフなし・無言の間 0.8秒厳守】チャッピーが無言で天を仰ぐオチ。音声は一切入れず、開始0.0秒でSE「チーン…」のみ再生し、きっちり0.8秒の余韻を残して終了する。",
-      "imagePrompt": "Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Comedic ending wide shot in @bg:dev-room: @char:chappy standing in the center foreground silently tilting her head all the way up toward the ceiling with a blank exhausted expression, while @char:boss and @char:jemy cheerfully high-five in the background near the wooden boss desk. Low eye-level front angle, character faces and main action positioned in the center to slightly upper-center safe zone. Full-bleed edge-to-edge background extending completely to the bottom with no white margins, borders, or fade bands. No text, no speech bubbles, no subtitles, no logos, no watermarks.",
-      "images": []
+      "motion": "shake",
+      "effect": "speedline-yellow",
+      "audioPrompt": "まったく悪びれず爽やかなドヤ顔で堂々と言い切るキレのあるオチ。SE：ジャン",
+      "imagePrompt": "@char:jemy @char:boss @char:chappy @bg:dev-room Cute modern Japanese anime style, 2-head-tall chibi character, clean lineart, soft cel-shaded lighting, vertical 9:16 composition. Low eye-level front-facing wide shot of the entire @bg:dev-room office with wooden boss desk at center back, cafe corner at back left, white desk and pink chair at front left, bookshelf and whiteboard at back right, and triple-monitor desk with sofa at front right; in the center wooden floor area, @char:jemy strikes a cheerful confident peace-sign pose with a bright grin, while @char:boss holds his head in comical realization beside him and @char:chappy throws both hands up exasperatedly on the left, characters positioned center to slightly upper-center, full-bleed wooden floor extending all the way to the bottom edge, no text, no subtitles, no speech bubbles, no logos, no watermarks, no white bottom margin or fade band."
     }
   ]
 }
